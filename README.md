@@ -21,4 +21,4 @@ OpenCodeは、コマンドライン（CLI）環境等で動作するインタラ
 2. エージェントや手動でタスクを実装・更新する。
 3. 検証スクリプト（`bash harness/scripts/verify.sh`）を実行して動作確認を行う。
 
-test
+test todowrite
